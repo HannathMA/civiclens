@@ -1,0 +1,93 @@
+{
+  "nav": {
+    "report": "Report Hazard",
+    "track": "My Reports",
+    "dashboard": "Authority Dashboard",
+    "login": "Login",
+    "logout": "Logout"
+  },
+  "landing": {
+    "hero_title": "Report. Route. Resolve.",
+    "hero_subtitle": "AI-powered civic safety reporting for Kerala. One tap to alert authorities about hazards near you.",
+    "cta_report": "Report a Hazard",
+    "cta_track": "Track My Reports",
+    "cta_map": "View Nearby Hazards",
+    "feature_1_title": "AI Classification",
+    "feature_1_desc": "Automatic hazard detection from photos, voice notes, and text in any language.",
+    "feature_2_title": "Instant Routing",
+    "feature_2_desc": "Reports automatically reach the right authority — Fire, Police, PWD, KSEB, or Water Authority.",
+    "feature_3_title": "Real-time Updates",
+    "feature_3_desc": "Track your report status live. Get notified when help is dispatched.",
+    "feature_4_title": "Works Offline",
+    "feature_4_desc": "Submit reports even on 2G. Reports sync automatically when connection returns."
+  },
+  "report": {
+    "title": "Report a Hazard",
+    "subtitle": "Submit photos, voice notes, or a description. We'll route it instantly.",
+    "section_media": "Photos & Voice",
+    "section_location": "Location",
+    "section_details": "Details",
+    "photo_label": "Add Photos",
+    "photo_hint": "Upload up to 5 photos (compressed automatically)",
+    "voice_label": "Voice Note",
+    "voice_record": "Hold to Record",
+    "voice_stop": "Stop Recording",
+    "voice_play": "Play Recording",
+    "voice_retake": "Re-record",
+    "description_label": "Description",
+    "description_placeholder": "Describe the hazard... (optional if you uploaded a photo or voice note)",
+    "severity_label": "Severity",
+    "severity_low": "Low",
+    "severity_medium": "Medium",
+    "severity_high": "High",
+    "severity_critical": "Critical / Emergency",
+    "category_label": "Hazard Type (optional)",
+    "gps_detecting": "Detecting your location...",
+    "gps_found": "Location detected",
+    "gps_error": "Could not get location — please pin manually",
+    "gps_manual": "Pin location manually on map",
+    "submit": "Submit Report",
+    "submitting": "Submitting...",
+    "success": "Report submitted successfully!",
+    "error_min_input": "Please add at least a description, photo, or voice note.",
+    "offline_queued": "You're offline. Report saved and will sync when connected."
+  },
+  "track": {
+    "title": "My Reports",
+    "subtitle": "Track the status of your submitted reports.",
+    "empty": "You haven't submitted any reports yet.",
+    "report_id": "Report ID",
+    "submitted": "Submitted",
+    "category": "Category",
+    "severity": "Severity",
+    "status": "Status",
+    "authority": "Assigned To"
+  },
+  "status": {
+    "pending": "Pending",
+    "received": "Received",
+    "in_progress": "In Progress",
+    "resolved": "Resolved",
+    "false_report": "False Report",
+    "moderation": "Under Review"
+  },
+  "severity": {
+    "low": "Low",
+    "medium": "Medium",
+    "high": "High",
+    "critical": "Critical"
+  },
+  "safety_tips": {
+    "title": "⚠️ Stay Safe — Help is on the way",
+    "close": "Got it"
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Something went wrong",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "save": "Save",
+    "close": "Close",
+    "or": "or"
+  }
+}
